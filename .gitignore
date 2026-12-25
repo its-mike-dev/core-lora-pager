@@ -1,0 +1,30 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.vscode/
+.idea/
+
+# PlatformIO / Firmware build artifacts
+.pio/
+.pioenvs/
+.piolibdeps/
+firmware/.pio/
+*.bin
+*.elf
+
+# KiCad / PCB backups
+*-backups/
+*.kicad_pcb-bak
+*.kicad_sch-bak
+fp-info-cache
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Local private AI agent notes (keep local paths out of public repo)
+AGENTS.md
+.agents/
