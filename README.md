@@ -1,4 +1,4 @@
-# LARK — Long-range Asynchronous Radio Keypad (`Core LoRa Pager`)
+# LARK - Long-range Asynchronous Radio Keypad (`Core LoRa Pager`)
 
 Open-source pocket LoRa keypad targeting a **sub-$20 base BOM** and **mostly solderless assembly** for off-grid messaging without cell towers or SIM cards.
 
