@@ -6,7 +6,7 @@ Open-source pocket LoRa keypad targeting a **sub-$20 base BOM** and **mostly sol
 | :---: | :---: | :---: |
 | ![Front UI](media/photos/01_front_ui.jpg) | ![Shell Angle](media/photos/02_shell_angle.jpg) | ![Open Internals](media/photos/03_internals.jpg) |
 
-**Status:** First 3D-printed enclosure is on the desk and test-fitted. Next: fix mounting tolerances, wire the 2-node LoRa messaging firmware, and build the Rev 1 2-layer carrier PCB + modular expansion slot (including an experimental bio-sensing module concept).
+**[Build log with photos](docs/BUILD_LOG.md)** · January 2, 2027 · v1 runs on USB with a working display and keypad. v2 is at the paper mockup and CAD stage. Battery power and two-way LoRa messaging are pending.
 
 ## Files
 - `cad/v2/` - Editable STEP files (`PAGER_V2_CLEAN.step`, `PAGER_V2_SHELL.step`), printable STLs (`PAGER_V2_23_STL.zip`), and 1:1 fit template (`PAGER_V2_check.pdf`)
